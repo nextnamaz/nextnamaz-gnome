@@ -1,0 +1,9 @@
+{
+  "uuid": "nextnamaz@nextnamaz.com",
+  "name": "NextNamaz",
+  "description": "Prayer times from your NextNamaz screen in the top bar: a countdown to the next prayer, today's times when clicked, and a reminder 20 minutes before each prayer.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.nextnamaz",
+  "url": "https://github.com/nextnamaz/nextnamaz-gnome",
+  "version": 1
+}

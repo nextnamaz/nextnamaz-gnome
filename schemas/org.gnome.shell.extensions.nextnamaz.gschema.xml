@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.nextnamaz" path="/org/gnome/shell/extensions/nextnamaz/">
+    <key name="screen" type="s">
+      <default>''</default>
+      <summary>NextNamaz screen link</summary>
+      <description>The TV link (https://www.nextnamaz.com/tv/…) or settings link (…/s/…) of the screen whose times are shown.</description>
+    </key>
+  </schema>
+</schemalist>
